@@ -1,0 +1,21 @@
+# Gradle & Android Build Outputs
+.gradle/
+build/
+app/build/
+*.apk
+*.aar
+
+# Xcode & Apple Build Outputs
+DerivedData/
+iOSCalculator.xcodeproj/project.xcworkspace/
+iOSCalculator.xcodeproj/xcuserdata/
+*.xcarchive
+
+# IDE Files
+.idea/
+*.iml
+.DS_Store
+
+### IntelliJ IDEA ###
+out/
+.kotlin
